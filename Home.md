@@ -18,3 +18,7 @@ Use the **bronzeaxe** to work with this mod, but remember to use **//wand**
 | ```//contract <number> <direction> ```| Contract the selected area X blocks on the selected direction |
 |---|---|
 | ```//limit <number>``` | Set the limit number of blocks that you can replace on a selected area |
+Note: `<block>` can be the name of the block or the id of the block. For example: air = 0
+
+### How to select an area
+![](http://wiki.sk89q.com/w/content/d/dc/Cuboid.png)

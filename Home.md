@@ -33,5 +33,9 @@ An area is like 3D rectangle. In AdvancedWand, you select the region that you wa
 | ```//expand <number> <direction>``` | Expand the selected area X blocks on the selected direction |
 | ```//contract <number> <direction> ```| Contract the selected area X blocks on the selected direction |
 |---|---|
+|```//size```| It says the size of the selected area |
+|```//info```| Show how many blocks there are of each type in the selected area |
+|```//count <block>```| Count how many blocks are in the selected area |
+|---|---|
 | ```//limit <number>``` | Set the limit number of blocks that you can replace on a selected area |
 Note: `<block>` can be the name of the block or the id of the block. For example: air = 0

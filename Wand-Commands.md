@@ -8,7 +8,7 @@ To use the Wand, you need permissions. You can use /cheats on or add the permiss
 |---|---|
 | ```//set <block>``` | Set ALL the blocks on the selected area to the selected block |
 | ```//replace <block1> <block2>```| Replace the block1 with block 2 on the selected area |
-| ```//wall <block>``` | Build walls on the selecte region (replace the middle with air) |
+| ```//wall <block>``` | Build walls on the selected region (replace the middle with air) |
 |---|---|
 | ```//expand <number> <direction>``` | Expand the selected area X blocks on the selected direction |
 | ```//contract <number> <direction> ```| Contract the selected area X blocks on the selected direction |

@@ -39,4 +39,4 @@ An area is like 3D rectangle. In AdvancedWand, you select the region that you wa
 |---|---|
 | ```//limit <number>``` | Set the limit number of blocks that you can replace on a selected area |
 
-Note: `<block>` can be the name of the block or the id of the block. For example: air = 0
+**Note**: `<block>` can be the **name** of the block or the **id** of the block. For example: air = 0

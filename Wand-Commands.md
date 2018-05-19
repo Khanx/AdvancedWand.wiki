@@ -1,5 +1,7 @@
 To use the Wand, you need permissions. You can use /cheats on or add the permission "khanx.wand" to the permission file.
 
+Use the **bronzeaxe** to work with this mod, but remember to use **//wand**
+
 |Command|Description|
 |---|---|
 | ```//wand``` | Activate or desactivate the wand |

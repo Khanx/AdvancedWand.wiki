@@ -20,23 +20,42 @@ An area is like 3D rectangle. In AdvancedWand, you select the region that you wa
 
 ### Wand Commands:
 
-|Command|Description|
-|---|---|
-| ```//wand``` | Activate or desactivate the wand |
-| ```//pos1``` | Set the corner1 on your position |
-| ```//pos2``` | Set the corner2 on your position |
-|---|---|
-| ```//set <block>``` | Set ALL the blocks on the selected area to the selected block |
-| ```//replace <block1> <block2>```| Replace the block1 with block 2 on the selected area |
-| ```//wall <block>``` | Build walls on the selected region (replace the middle with air) |
-|---|---|
-| ```//expand <number> <direction>``` | Expand the selected area X blocks on the selected direction |
-| ```//contract <number> <direction> ```| Contract the selected area X blocks on the selected direction |
-|---|---|
-|```//size```| It says the size of the selected area |
-|```//info```| Show how many blocks there are of each type in the selected area |
-|```//count <block>```| Count how many blocks are in the selected area |
-|---|---|
-| ```//limit <number>``` | Set the limit number of blocks that you can replace on a selected area |
+<> <- Variable set by the player
+
+[] <- Optional
+
+|Command|Description|Default arguments|
+|---|---|---|
+| `//wand` | Activate or desactivate the wand |-|
+| `//pos1` | Set the corner1 on your position |-|
+| `//pos2` | Set the corner2 on your position |-|
+--- 
+|Command|Description|Default arguments|
+|---|---|---|
+| `//set [<block>]` | Set ALL the blocks on the selected area to the selected *block* | Set to air all the blocks |
+| `//replace <block1> [<block2>]`| Replace the *block1* with *block2* on the selected area | Replace all the blocks that are **not air** with *block2* |
+| `//wall <block1> [<block2>]` | Build walls on the selected region with *block1* and the inner region with *block2* | Build walls on the selected area with *block1* |
+--- 
+|Command|Description|Default arguments|
+|---|---|---|
+| `//move <number> [<direction>]` | Move the selected area *number* blocks on the selected direction | Move the selected area *number* blocks **forward** |
+| `//copy` | Copy to the _clipboard_ the selected area. **Takes into account the position of the player when make a copy** |-|
+| `//cut` | Copy to the _clipboard_ the selected area and remove the blocks of the selected area |-|
+| `//paste` | Paste from the _clipboard_ **Takes into account the position of the player when make a copy** |-|
+--- 
+|Command|Description|Default arguments|
+|---|---|---|
+| `//expand <number> [<direction>]` | Expand the selected area *number* blocks on the selected direction | Expand the selected area *number* blocks forward |
+| `//contract <number> [<direction>] `| Contract the selected area *number* blocks on the selected direction | Contract the selected area *number* blocks forward |
+--- 
+|Command|Description|Default arguments|
+|---|---|---|
+|`//size`| It says the size of the selected area |-|
+|`//info`| Show how many blocks there are of each type in the selected area |-|
+|`//count <block>`| Count how many blocks are in the selected area |-|
+--- 
+|Command|Description|Default arguments|
+|---|---|---|
+| `//limit <number>` | Set the limit *number* of blocks that you can replace on a selected area |-|
 
 **Note**: `<block>` can be the **name** of the block or the **id** of the block. For example: air = 0

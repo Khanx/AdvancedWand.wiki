@@ -42,8 +42,8 @@ An area is like 3D rectangle. In AdvancedWand, you select the region that you wa
 | `//rotate` | Rotate the selected area | - |
 | `//copy` | Copy to the _clipboard_ the selected area. **Takes into account the position of the player when make a copy** |-|
 | `//cut` | Copy to the _clipboard_ the selected area and remove the blocks of the selected area |-|
-| `//paste [<name>]` | Paste from the _clipboard_ **Takes into account the position of the player when make a copy** | Paste the blueprint with the name <name> |
-| `//save <name>` | Create a blueprint with the name <name> from the _clipboard_ |-|
+| `//paste [<name>]` | Paste from the _clipboard_ **Takes into account the position of the player when make a copy** | Paste the blueprint with the name _name_ |
+| `//save <name>` | Create a blueprint with the name _name_ from the _clipboard_ |-|
 --- 
 |Command|Description|Default arguments|
 |---|---|---|

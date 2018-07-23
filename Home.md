@@ -26,7 +26,7 @@ An area is like 3D rectangle. In AdvancedWand, you select the region that you wa
 
 |Command|Description|Default arguments|
 |---|---|---|
-| `//wand` | Activate or desactivate the wand |-|
+| `//wand` | Activate or deactivate the wand |-|
 | `//pos1` | Set the corner1 on your position |-|
 | `//pos2` | Set the corner2 on your position |-|
 --- 

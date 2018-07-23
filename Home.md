@@ -1,6 +1,6 @@
 ### First things first
 
-This mod can be **very dangerous**, so you need permissions to work with it. You can giver permissions yourself using the command `/cheats on` or adding the permission `khanx.wand` to the permission file.
+This mod can be **very dangerous**, so you need permissions to work with it. You can give permissions yourself using the command `/cheats on` or adding the permission `khanx.wand` to the permission file.
 
 
 

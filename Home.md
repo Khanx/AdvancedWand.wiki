@@ -1,4 +1,4 @@
-### First things first
+### Before starting
 
 This mod can be **very dangerous**, so you need permissions to work with it. You can give permissions yourself using the command `/cheats on` or adding the permission `khanx.wand` to the permission file.
 

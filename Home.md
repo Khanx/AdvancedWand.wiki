@@ -2,17 +2,14 @@
 
 This mod can be **very dangerous**, so you need permissions to work with it. You can give permissions yourself using the command `/cheats on` or adding the permission `khanx.wand` to the permission file.
 
-The mod also include a setting file on "*..\Steam\steamapps\workshop\content\366090\1934173369*" which can be modified to disable the security of the mod, increase the default max amount of blocks or change the speed of work of the mod.
-
-If the security is enabled, the mod will not work with blocks that the user is not supposed to be able to have, for example water or banner.
+The mod also includes a setting file on "*..\Steam\steamapps\workshop\content\366090\1934173369*" which can be modified to  increase the default max amount of blocks or change the speed of work of the mod.
 
 The setting file looks like:
 
 `
 {
 	"default_limit": 100000,
-	"speed": 750,
-	"security": true
+	"speed": 750
 }
 `
 Note: To disable the security change the word "true" to "false" using a text editor.

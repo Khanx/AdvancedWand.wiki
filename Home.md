@@ -21,7 +21,7 @@ An area is like 3D rectangle. In AdvancedWand, you select the region that you wa
 
 #### How do you choose the two points?
 
-* Left and right click blocks while holding a **bronze axe**
+* Left and right click blocks while holding a **bronze tools**
 * Stand somewhere and type //pos1 and //pos2
 
 **Note**: Remember to activate the wand before using `//wand`

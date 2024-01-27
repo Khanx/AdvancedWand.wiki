@@ -1,8 +1,8 @@
 ### Before starting
 
-This mod can be **very dangerous**, so you need permissions to work with it. You can give permissions yourself using the command `/cheats on` or adding the permission `khanx.wand` to the permission file.
+This mod can be **very dangerous**, so you need permissions to work with it. You can give permissions yourself using the command `/disableachievements` or adding the permission `khanx.wand` to the permission file.
 
-The mod also includes a setting file on "*..\Steam\steamapps\workshop\content\366090\1934173369*" which can be modified to  increase the default max amount of blocks or change the speed of work of the mod.
+The mod also includes a setting file on "*..\Steam\steamapps\workshop\content\366090\1934173369*" which can be modified to increase the default max amount of blocks or change the speed of work of the mod.
 
 The setting file looks like:
 
